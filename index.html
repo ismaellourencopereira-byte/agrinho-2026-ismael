@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoFuture 2050</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#07121f,#102a43,#0f5132);
+    color:white;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.7)),
+    url('https://images.unsplash.com/photo-1473448912268-2022ce9509d8');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    max-width:800px;
+    margin:auto;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:20px;
+    overflow:hidden;
+    margin:50px 0;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.content{
+    padding:30px;
+}
+
+.content h2{
+    color:#4dff91;
+    margin-bottom:15px;
+    font-size:1.8rem;
+}
+
+.content p{
+    margin-bottom:25px;
+    line-height:1.6;
+}
+
+.info{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.box{
+    background:rgba(255,255,255,0.05);
+    padding:15px;
+    border-radius:10px;
+}
+
+.box h3{
+    margin-bottom:10px;
+    color:#4dff91;
+}
+
+.box ul{
+    list-style:none;
+    padding-left:0;
+}
+
+.box li{
+    padding:5px 0;
+    padding-left:20px;
+    position:relative;
+}
+
+.box li:before{
+    content:"✓ ";
+    position:absolute;
+    left:0;
+    color:#4dff91;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    margin-top:50px;
+    background:#000;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.5rem;
+    }
+    
+    .hero p{
+        font-size:1rem;
+    }
+    
+    .info{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<div>
+<h1>EcoFuture 2050</h1>
+<p>
+Tecnologias inovadoras que podem transformar as cidades
+e combater os impactos ambientais das próximas décadas.
+</p>
+</div>
+</section>
+
+<div class="container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742" alt="Telhados Produtivos">
+
+<div class="content">
+<h2>🌱 Telhados Produtivos</h2>
+
+<p>
+Transformam telhados em áreas de cultivo e geração de energia,
+aproveitando espaços antes inutilizados.
+</p>
+
+<div class="info">
+
+<div class="box">
+<h3>Vantagens</h3>
+<ul>
+<li>Produção local de alimentos</li>
+<li>Energia solar</li>
+<li>Redução do calor urbano</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Desafios</h3>
+<ul>
+<li>Investimento inicial</li>
+<li>Manutenção periódica</li>
+<li>Adaptação estrutural</li>
+</ul>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Cidades-Esponja">
+
+<div class="content">
+<h2>💧 Cidades-Esponja</h2>
+
+<p>
+Projetadas para absorver água da chuva e reduzir enchentes,
+utilizando jardins filtrantes e pavimentos permeáveis.
+</p>
+
+<div class="info">
+
+<div class="box">
+<h3>Benefícios</h3>
+<ul>
+<li>Menos enchentes</li>
+<li>Mais áreas verdes</li>
+<li>Melhor drenagem</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Desafios</h3>
+<ul>
+<li>Reformas urbanas</li>
+<li>Planejamento técnico</li>
+<li>Custos públicos</li>
+</ul>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f" alt="Drones para Reflorestamento">
+
+<div class="content">
+<h2>🚁 Drones para Reflorestamento</h2>
+
+<p>
+Tecnologia capaz de plantar milhares de sementes em áreas
+de difícil acesso em poucas horas.
+</p>
+
+<div class="info">
+
+<div class="box">
+<h3>Benefícios</h3>
+<ul>
+<li>Reflorestamento rápido</li>
+<li>Menor custo</li>
+<li>Monitoramento ambiental</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Desafios</h3>
+<ul>
+<li>Capacitação técnica</li>
+<li>Investimento tecnológico</li>
+<li>Dependência climática</li>
+</ul>
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+
+<footer>
+<h3>EcoFuture 2050</h3>
+<p>Construindo um futuro sustentável através da inovação.</p>
+</footer>
+
+</body>
+</html>
